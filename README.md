@@ -22,7 +22,7 @@ Crie um repositório GitHub com os arquivos desta pasta, depois um serviço Web 
 - Start Command: `streamlit run app.py --server.address 0.0.0.0 --server.port $PORT`
 - Plano gratuito, se disponível.
 
-**URL da aplicação publicada: pendente de deploy e confirmação.** Substitua esta indicação pela URL real somente depois de testar o acesso.
+**Aplicação publicada:** [Acessar o dashboard no Render](https://sprint5-growth-analytics-vehicles.onrender.com). Deploy gratuito confirmado em 29/12/2026, com teste online do filtro Pesquisa (78 anúncios, 1.401 leads, CPL €10,66 e conversão 8,56%) e da ocultação do histograma. O plano gratuito pode apresentar atraso na primeira abertura após inatividade.
 
 ## Notebook
 Abra `notebooks/EDA.ipynb` no Jupyter ou VS Code. A base é localizada a partir da raiz ou da pasta notebooks. Execute as células em ordem.
@@ -41,5 +41,5 @@ Os três testes automatizados passaram localmente. As quatro células do noteboo
 - Ler e reproduzir a análise; confirmar como são calculados CPL, CTR e conversão.
 - Alterar um filtro, uma visualização e algum aspecto do código, explicando o motivo.
 - Confirmar regras acadêmicas sobre assistência de IA e atribuição.
-- Conferir repositório, publicar e validar a URL em navegador; atualizar o README.
+- Revisar e reproduzir os resultados do [aplicativo publicado](https://sprint5-growth-analytics-vehicles.onrender.com).
 - Fazer a entrega pessoalmente caso exigido pelo curso e responder às revisões.
